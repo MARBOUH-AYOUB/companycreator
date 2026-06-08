@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  font-family: Inter, sans-serif;
+}
+
+/* MAIN CARD */
+.card {
+  @apply bg-white p-8 rounded-3xl shadow-lg border border-gray-100;
+}
+
+/* TITLES */
+.title {
+  @apply text-2xl font-bold text-gray-800 mb-8;
+}
+
+/* FORM GRID */
+.form-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-5;
+}
+
+/* INPUT */
+.input {
+  @apply w-full h-12 px-4 rounded-xl border border-gray-300
+  bg-gray-50 text-gray-700 outline-none
+  focus:border-blue-500 focus:ring-4 focus:ring-blue-100
+  transition-all duration-200;
+}
+
+/* SMALL INPUT */
+.input-sm {
+  @apply h-11;
+}
+
+/* LABEL */
+.label {
+  @apply block mb-2 text-sm font-medium text-gray-700;
+}
+
+/* BUTTONS */
+.btn-primary {
+  @apply bg-blue-600 text-white px-6 py-3 rounded-xl
+  hover:bg-blue-700 transition font-medium shadow-sm;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-700 px-6 py-3 rounded-xl
+  hover:bg-gray-200 transition font-medium;
+}
+
+.btn-success {
+  @apply bg-green-600 text-white px-6 py-3 rounded-xl
+  hover:bg-green-700 transition font-medium shadow-sm;
+}
+
+/* STEP CARD */
+.step-card {
+  @apply bg-gray-50 border border-gray-200
+  rounded-2xl p-5;
+}
+
+/* SECTION */
+.section {
+  @apply border border-gray-200 rounded-2xl p-6 bg-white;
+}
+
+/* ERROR */
+.error {
+  @apply text-red-500 text-sm mt-1;
+}
+
+/* STEP BAR */
+.step-circle {
+  @apply w-10 h-10 rounded-full flex items-center
+  justify-center text-sm font-bold transition-all;
+}
+
+.step-active {
+  @apply bg-blue-600 text-white shadow-md;
+}
+
+.step-done {
+  @apply bg-green-500 text-white;
+}
+
+.step-inactive {
+  @apply bg-gray-300 text-gray-600;
+}
+
+/* PREVIEW BLOCK */
+.preview-block {
+  @apply border border-gray-200 rounded-2xl
+  p-5 bg-gray-50;
+}
+
+/* SCROLL */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 20px;
+}
+
+
+
+/* MOBILE */
+/* RESPONSIVE FIXES */
+
+html,
+body,
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inputs */
+input,
+select,
+textarea,
+button {
+  font-size: 16px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .card {
+    @apply p-4 rounded-2xl;
+  }
+
+  .title {
+    @apply text-xl mb-6;
+  }
+
+  .form-grid {
+    @apply grid-cols-1 gap-4;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-success {
+    @apply w-full justify-center;
+  }
+
+}
+
+@keyframes fall {
+
+  from {
+    transform:
+      translateY(-120px)
+      rotate(0deg);
+  }
+
+  to {
+    transform:
+      translateY(120vh)
+      rotate(360deg);
+  }
+
+}
